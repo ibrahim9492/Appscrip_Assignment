@@ -7,7 +7,7 @@ It replicates the layout and structure of a Product Listing Page (PLP) with filt
 
 ## 🌐 Live Demo
 
-👉 **[View Live Project](https://appscrip-task-sachin.vercel.app/)**  
+👉 **[View Live Project](https://appscrip-assignment-six.vercel.app/)**  
 *(Deployed on Vercel)*
 
 ---
@@ -53,4 +53,6 @@ It replicates the layout and structure of a Product Listing Page (PLP) with filt
 
 1. **Clone or Extract ZIP**
    ```bash
-   cd appscrip-final-header-fixed
+   git clone https://github.com/ibrahim9492/Appscrip_Assignment.git
+
+   cd Appscrip_Assignment
